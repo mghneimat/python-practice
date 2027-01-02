@@ -88,9 +88,8 @@ On the third line, print the top-level domain (the part following the dot).
 "Email Service Provider Is nn"
 "Top Level Domain Is sa"
 '''
-email = input("Enter your email address: ").strip().lower()
-print(f"Your Name Is {email.split('@')[0].capitalize()}")
-print(f"Email Service Provider Is {email.split('@')[1].split('.')[0]}")
-print(f"Top Level Domain Is {email.split('.')[-1]}")
-print(type(email.split('.')))
-print("#"*100)
+# email = input("Enter your email address: ").strip().lower()
+# print(f"Your Name Is {email.split('@')[0].capitalize()}")
+# print(f"Email Service Provider Is {email.split('@')[1].split('.')[0]}")
+# print(f"Top Level Domain Is {email.split('.')[-1]}")
+# print("#"*100)
